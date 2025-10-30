@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaya Hidup Digital</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffe6f2;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+  }
+  header {
+    background-color: #ff99cc;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    animation: fadeIn 2s ease;
+  }
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+  section {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+  }
+h1 {
+      font-size: 40px;
+      color: #ff3399;
+      margin-top: 80px;
+      animation: naikTurun 3s ease-in-out infinite, berkilau 2s infinite alternate;
+    }
+
+    @keyframes berkilau {
+      0% { text-shadow: 0 0 5px #ff99cc, 0 0 10px #ff66b2; }
+      100% { text-shadow: 0 0 20px #ff33aa, 0 0 30px #ff66cc; }
+    }
+
+    p {
+      font-size: 18px;
+      color: #333;
+      margin: 20px auto;
+      width: 80%;
+      line-height: 1.6;
+    }
+  h2 {
+    color: #ff66b2;
+  }
+  img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+  }
+  img:hover {
+    transform: scale(1.05);
+  }
+  iframe {
+    width: 100%;
+    height: 360px;
+    border-radius: 12px;
+    margin-top: 10px;
+  }
+  audio {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .quiz {
+    background-color: #ffd6eb;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+  }
+  button {
+    background-color: #ff66b2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    background-color: #ff3385;
+  }
+  footer {
+    background-color: #ff99cc;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌸 Gaya Hidup Digital 🌸</h1>
+  <p>Memahami peranan teknologi dalam kehidupan moden</p>
+</header>
+
+<section>
+  <h2>1. Konsep Gaya Hidup Digital</h2>
+  <p>
+    Gaya hidup digital ialah cara hidup masyarakat moden yang menggunakan teknologi 
+    dalam pelbagai aspek kehidupan — termasuk pembelajaran, komunikasi, hiburan dan urusan harian. 
+    Dengan gaya hidup digital, kita dapat melaksanakan tugasan dengan lebih pantas, berhubung dengan ramai orang, 
+    dan memperoleh maklumat dalam sekelip mata. Namun, penting untuk mengamalkan keselamatan siber 
+    dan penggunaan teknologi secara beretika.
+  </p>
+  <img src="data:image/jpeg;base64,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" "width:11 cm height:11 cm" alt="Teknologi harian">
+</section>
+
+<section>
+<h2>Video Gaya Hidup Digital</h2>
+<div class="multimedia-box">
+    <video controls width="100%" height="315">
+        <source src="Gaya Hidup Digital Malaysia(Kampung Maju) Liga Remaja Kreatif 2015.MP4" type="video/mp4">
+        Maaf, pelayar anda tidak menyokong video HTML5.
+    </video>
+    
+    <p style="margin-top: 15px; font-style: italic;">
+        
+    </p>
+    
+    <a href="Gaya Hidup Digital Malaysia(Kampung Maju) Liga Remaja Kreatif 2015.MP4" target="_blank" class="btn-video-alt">
+        Muat Turun Video (Jika Tidak Dapat Dimainkan)
+    </a>
+</div>
+
+
+</section>
+
+<section>
+  <h2>Dengar audio berikut ketika sedang menjawab kuiz! :<h2>
+  <audio controls>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    Browser anda tidak menyokong audio.
+  </audio>
+</section>
+
+<section>
+  <h2>3. Kuiz Interaktif 🧠</h2>
+
+  <div class="quiz">
+    <p><b>Kuiz 1:</b> Apakah maksud gaya hidup digital?</p>
+    <button onclick="checkAnswer(1, 'A')">A. Penggunaan teknologi dalam kehidupan seharian</button><br>
+    <button onclick="checkAnswer(1, 'B')">B. Gaya berpakaian moden</button><br>
+    <p id="quiz1"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>Kuiz 2:</b> Apakah contoh komunikasi digital?</p>
+    <button onclick="checkAnswer(2, 'A')">A. Menulis surat tangan</button><br>
+    <button onclick="checkAnswer(2, 'B')">B. Menghantar mesej melalui WhatsApp</button><br>
+    <p id="quiz2"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>Kuiz 3:</b> Apakah langkah asas keselamatan siber?</p>
+    <button onclick="checkAnswer(3, 'A')">A. Kongsi kata laluan dengan rakan</button><br>
+    <button onclick="checkAnswer(3, 'B')">B. Gunakan kata laluan yang kuat</button><br>
+    <p id="quiz3"></p>
+  </div>
+</section>
+
+<section>
+  </style>
+</head>
+<body>
+
+  <h2>Kuiz Interaktif 2 </h2>
+  <p>Tekan butang di bawah untuk menjawab kuiz Gaya Hidup Digital:</p>
+
+  <button onclick="window.open('https://share.google/Sjmxf5e1PCQ3bwJ0l', '_blank')">
+    🧠 Mulakan Kuiz Gaya Hidup Digital
+  </button>
+
+</section>
+
+<h2>Rujukan</h2>
+<ul>
+  <li><a href="https://share.google/iAuWicJg4isayaDn7" target="_blank">https://share.google/iAuWicJg4isayaDn7</a></li>
+  <li><a href="https://share.google/r40Jp5VXTqmg0yMiq" target="_blank">https://share.google/r40Jp5VXTqmg0yMiq</a></li>
+  <li><a href="https://share.google/hXmgxkbgIDMzJsmpY" target="_blank">https://share.google/hXmgxkbgIDMzJsmpY</a></li>
+</ul>
+
+
+
+
+<footer>
+  <p>&copy; 2025 DigitalLife Studio | Dicipta oleh Pereka Kandungan Digital</p>
+</footer>
+
+<script>
+function checkAnswer(quiz, answer) {
+  let result = "";
+  if (quiz === 1) {
+    result = (answer === 'A') ? "✅ Betul! Gaya hidup digital melibatkan penggunaan teknologi harian." : "❌ Salah, cuba lagi.";
+    document.getElementById("quiz1").innerHTML = result;
+  }
+  if (quiz === 2) {
+    result = (answer === 'B') ? "✅ Betul! WhatsApp ialah contoh komunikasi digital." : "❌ Salah, cuba lagi.";
+    document.getElementById("quiz2").innerHTML = result;
+  }
+  if (quiz === 3) {
+    result = (answer === 'B') ? "✅ Tepat! Kata laluan kuat melindungi akaun anda." : "❌ Salah, pastikan anda tahu tentang keselamatan siber.";
+    document.getElementById("quiz3").innerHTML = result;
+  }
+}
+</script>
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+   
+
+   
+
+
